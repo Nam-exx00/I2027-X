@@ -15,7 +15,8 @@
 - Created & Designed By **Nam_exx00** On Jan 1, 2027
 - `16` Registers
 - Only `22` instructions in the standard module.
-- 16-Bit Width
+- At Least 16-Bit Width
+- `5` Modules
 
 ## Map
 
@@ -24,5 +25,15 @@
         - `instable.md`: Insturction defines are in it.
         - `model.md`: Defined Register & Memory Model
         - `everinst.md`: Defined Instruction Space Allcation
+    - `stdw/`:
+        - `instable.md`: Insturction defines are in it.
+        - `model.md`: Defined Register & Memory Model
+    - `stdl/`:
+        - `instable.md`: Insturction defines are in it.
+        - `model.md`: Defined Register & Memory Model
+    - `stdmul/`:
+        - `instable.md`: Insturction defines are in it.
+    - `stdiv/`:
+        - `instable.md`: Insturction defines are in it.
 - `README.md`: This File
 - `LICENSE`: License
